@@ -1,0 +1,605 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "Gilroy";
+  src: url(/fonts/Gilroy-Regular.e91c08629c0684fd5ec1.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url(fonts/Gilroy-RegularItalic.56d767435a55c77a3be4.woff2) format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url(/fonts/Gilroy-Medium.d863c38fdfdfddda8a38.woff2) format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url(/fonts/Gilroy-Semibold.f2884d073178030a6f83.woff2) format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url(/fonts/Gilroy-Bold.950170aa8587b547d1d1.woff2) format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Gilroy";
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+}
+.content .left {
+  display: flex;
+  flex-direction: column;
+}
+.content .left .shirt-name {
+  padding: 0 10px;
+}
+.content .left .shirts {
+  display: flex;
+}
+.content .left .shirts .shirt input[type=radio] {
+  display: none;
+}
+.content .left .shirts .shirt input[type=radio]:checked + label {
+  border-color: #333;
+}
+.content .left .shirts .shirt input[type=radio]:checked + label:before {
+  content: "✓";
+  background-color: #333;
+  transform: scale(1);
+}
+.content .left .shirts .shirt input[type=radio]:checked + label img {
+  transform: scale(0.9);
+  box-shadow: 0 0 5px #333;
+  z-index: -1;
+}
+.content .left .shirts .shirt label {
+  border: 1px solid #ddd;
+  padding: 10px;
+  display: block;
+  position: relative;
+  margin: 10px;
+  cursor: pointer;
+}
+.content .left .shirts .shirt label:before {
+  background-color: white;
+  color: white;
+  content: " ";
+  display: block;
+  border-radius: 50%;
+  border: 1px solid grey;
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 25px;
+  height: 25px;
+  text-align: center;
+  line-height: 25px;
+  transition-duration: 0.4s;
+  transform: scale(0);
+}
+.content .left .shirts .shirt label .img-div {
+  width: 150px;
+  overflow: hidden;
+}
+.content .left .shirts .shirt label .img-div img {
+  transition-duration: 0.2s;
+  transform-origin: 50% 50%;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.content .left .shirtdetails .detail {
+  display: flex;
+  flex-direction: column;
+}
+.content .left .shirtdetails .detail .color-name {
+  margin-top: 10px;
+}
+.content .left .shirtdetails .detail .color-name h3 {
+  padding: 10px;
+}
+.content .left .shirtdetails .detail .colors {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 10px;
+}
+.content .left .shirtdetails .detail .colors .color {
+  border: 2px solid gray;
+  border-radius: 50%;
+  padding: 2px;
+}
+.content .left .shirtdetails .detail .colors .color input[type=radio] {
+  display: none;
+}
+.content .left .shirtdetails .detail .colors .color input[type=radio]:checked + label {
+  border-color: #333;
+}
+.content .left .shirtdetails .detail .colors .color input[type=radio]:checked + label:before {
+  content: "✓";
+  background-color: #333;
+  transform: scale(1);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+.content .left .shirtdetails .detail .colors .color label {
+  display: block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+}
+.content .left .shirtdetails .detail .colors .color label:before {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  line-height: 21px;
+  color: #fff;
+}
+.content .left .shirtdetails .detail .colors .color:has(input:checked) {
+  border-color: #0098ff;
+  box-shadow: 0px 4px 14px rgba(56, 167, 247, 0.29);
+}
+.content .left .shirtdetails .sizes-div .size-name {
+  margin-top: 10px;
+}
+.content .left .shirtdetails .sizes-div .size-name h3 {
+  padding: 10px;
+}
+.content .left .shirtdetails .sizes-div .sizes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 10px;
+}
+.content .left .shirtdetails .sizes-div .sizes .size input[type=radio] {
+  display: none;
+}
+.content .left .shirtdetails .sizes-div .sizes .size input[type=radio]:checked + label {
+  border-color: #0098ff;
+  box-shadow: 0px 4px 14px rgba(56, 167, 247, 0.29);
+}
+.content .left .shirtdetails .sizes-div .sizes .size input[type=radio]:checked + label:before {
+  content: "✓";
+  background-color: #333;
+  transform: scale(1);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+.content .left .shirtdetails .sizes-div .sizes .size label {
+  display: block;
+  position: relative;
+  border-radius: 8px;
+  border: 2px solid #d2d1d1;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.content .left .shirtdetails .sizes-div .sizes .size label:before {
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  line-height: 21px;
+  color: #fff;
+}
+.content .left .location-name {
+  margin-top: 20px;
+}
+.content .left .location-name h3 {
+  padding: 0 10px;
+}
+.content .left .locations {
+  display: flex;
+  flex-wrap: wrap;
+}
+.content .left .locations .location input[type=checkbox] {
+  display: none;
+}
+.content .left .locations .location input[type=checkbox]:checked + label {
+  border-color: #333;
+}
+.content .left .locations .location input[type=checkbox]:checked + label:before {
+  content: "✓";
+  background-color: #333;
+  transform: scale(1);
+}
+.content .left .locations .location input[type=checkbox]:checked + label img {
+  transform: scale(0.9);
+  box-shadow: 0 0 5px #333;
+  z-index: -1;
+}
+.content .left .locations .location label {
+  border: 1px solid #ddd;
+  padding: 10px;
+  display: block;
+  position: relative;
+  margin: 10px;
+  cursor: pointer;
+}
+.content .left .locations .location label:before {
+  background-color: white;
+  color: white;
+  content: " ";
+  display: block;
+  border-radius: 50%;
+  border: 1px solid grey;
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 25px;
+  height: 25px;
+  text-align: center;
+  line-height: 25px;
+  transition-duration: 0.4s;
+  transform: scale(0);
+}
+.content .left .locations .location label .img-div {
+  width: 150px;
+  overflow: hidden;
+}
+.content .left .locations .location label .img-div img {
+  transition-duration: 0.2s;
+  transform-origin: 50% 50%;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.content .left .fileupload-name {
+  display: none;
+}
+.content .left .fileupload-name h3 {
+  padding: 10px 10px 10px 0;
+}
+.content .left .fileuploads-content:has(.fileuploads > :not(.displaynone)) .fileupload-name {
+  display: block;
+}
+.content .left .fileuploads-content {
+  padding-left: 10px;
+}
+.content .left .fileuploads-content .fileuploads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.content .left .fileuploads-content .fileuploads input::-webkit-outer-spin-button,
+.content .left .fileuploads-content .fileuploads input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.content .left .fileuploads-content .fileuploads input[type=number] {
+  -moz-appearance: textfield;
+}
+.content .left .fileuploads-content .fileuploads .fileupload {
+  width: 300px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d2d1d1;
+  position: relative;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .name-div {
+  text-align: center;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .name-div span {
+  font-size: 22px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .removed {
+  display: none !important;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .uploadagain {
+  display: flex;
+  justify-content: flex-end;
+  position: absolute;
+  top: 50px;
+  right: 15px;
+  width: 100%;
+  z-index: 9;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .uploadagain button {
+  border: 0;
+  background: 0;
+  outline: 0;
+  cursor: pointer;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .uploadagain button img {
+  width: 20px;
+  height: 20px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .input-div input {
+  display: none;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .input-div label {
+  width: 100%;
+  height: 300px;
+  max-height: 300px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  border: 2px dashed currentcolor;
+  cursor: pointer;
+  font-family: sans-serif;
+  outline: none;
+  overflow: hidden;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .img-div {
+  width: 100%;
+  height: 300px;
+  max-height: 300px;
+  position: relative;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .img-div img {
+  width: 100%;
+  height: 100%;
+  max-height: 300px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.content .left .fileuploads-content .fileuploads .fileupload .smallbuttons button {
+  background: 0;
+  border: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .smallbuttons button span {
+  font-size: 14px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .smallbuttons button span:hover {
+  text-decoration: underline;
+  color: rgb(49, 95, 233);
+}
+.content .left .fileuploads-content .fileuploads .fileupload .smallbuttons button img.preserveicon {
+  width: 14px;
+  height: 14px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size input {
+  height: 40px;
+  width: 100%;
+  padding: 0 5px 0 5px;
+  border: 1px solid #d6dae0;
+  border-radius: 4px;
+  outline: 0;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size input:focus {
+  border-color: #0098ff;
+  box-shadow: 0px 4px 14px rgba(56, 167, 247, 0.29);
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size span {
+  flex: 2;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv {
+  position: relative;
+  flex: 5;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .suffixinch {
+  position: absolute;
+  right: 26px;
+  top: 11px;
+  color: rgba(164, 187, 202, 0.5);
+  pointer-events: none;
+  font-size: 16px;
+  max-width: 40%;
+  overflow: hidden;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .up,
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .down {
+  background-color: #ccc;
+  cursor: pointer;
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  right: 3px;
+  opacity: 0.5;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .up {
+  top: 3px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .up::after {
+  content: "";
+  display: block;
+  border-color: #000 rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 0px 5px 5px 5px;
+  height: 0px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto auto;
+  width: 0px;
+  top: 5px;
+  cursor: pointer;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .down {
+  bottom: 3px;
+}
+.content .left .fileuploads-content .fileuploads .fileupload .size .innerinputdiv .down::after {
+  content: "";
+  display: block;
+  border-color: #000 rgba(0, 0, 0, 0);
+  border-style: solid;
+  border-width: 5px 5px 0px 5px;
+  height: 0px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: auto auto;
+  width: 0px;
+  bottom: 5px;
+  cursor: pointer;
+}
+.content .left .fileuploads-content .fileuploads .fileupload.frontcenter .img-div {
+  background: url("./frontcenter-bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.content .left .fileuploads-content .fileuploads .fileupload.leftsleeve .img-div {
+  background: url("./leftsleeve-bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.content .left .fileuploads-content .fileuploads .fileupload.rightsleeve .img-div {
+  background: url("./rightsleeve-bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.content .left .fileuploads-content .fileuploads .fileupload.frontleftchest .img-div {
+  background: url("./frontchest-bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.content .left .fileuploads-content .fileuploads .fileupload.back .img-div {
+  background: url("./backcenter-bg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.content .right {
+  width: 400px;
+  padding: 20px;
+  background-color: #d2d1d1;
+  min-height: 100vh;
+}
+.content .right .receipt-div {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 20px;
+}
+.content .right .receipt-div .receipt {
+  background-color: #fff;
+  padding: 10px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 8px;
+}
+.content .right .receipt-div .receipt .title-div, .content .right .receipt-div .receipt .receipt-items, .content .right .receipt-div .receipt .receipt-total {
+  padding: 10px;
+}
+.content .right .receipt-div .receipt .receipt-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.content .right .receipt-div .receipt .receipt-items .item {
+  display: flex;
+  justify-content: space-between;
+}
+.content .right .receipt-div .receipt .receipt-items .item span {
+  font-size: 18px;
+}
+.content .right .receipt-div .receipt .receipt-total {
+  border-top: 1px solid #d2d1d1;
+}
+.content .right .receipt-div .receipt .receipt-total .total {
+  display: flex;
+  justify-content: space-between;
+}
+.content .right .receipt-div .receipt .receipt-total .total span {
+  font-size: 18px;
+  font-weight: bold;
+}
+.content .right .receipt-div .quantity-div {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.content .right .receipt-div .quantity-div span {
+  font-size: 18px;
+}
+.content .right .receipt-div .quantity-div .quantity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.content .right .receipt-div .quantity-div .quantity .minus-div button, .content .right .receipt-div .quantity-div .quantity .plus-div button {
+  border: 0;
+  cursor: pointer;
+  background-color: #d2d1d1;
+  border-radius: 8px;
+  width: 25px;
+  height: 25px;
+}
+.content .right .receipt-div .quantity-div .quantity .minus-div button i, .content .right .receipt-div .quantity-div .quantity .plus-div button i {
+  font-size: 17px;
+}
+.content .right .receipt-div .quantity-div .quantity .input-div input {
+  border: none;
+  outline: none;
+  width: 60px;
+  text-align: center;
+  font-size: 18px;
+  padding: 0 12px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  height: 100%;
+  text-align: center;
+}
+.content .right .receipt-div .quantity-div .quantity .input-div input[type=number] {
+  -moz-appearance: textfield;
+}
+.content .right .receipt-div .quantity-div .quantity .input-div input::-webkit-outer-spin-button,
+.content .right .receipt-div .quantity-div .quantity .input-div input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.content .right .receipt-div .addtocartdiv .addtocart {
+  border-radius: 8px;
+  background-color: #007B00;
+  border: 0;
+  width: 100%;
+  padding: 10px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.displaynone {
+  display: none !important;
+}/*# sourceMappingURL=style.css.map */

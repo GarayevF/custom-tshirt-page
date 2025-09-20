@@ -1,0 +1,642 @@
+@import "_fonts.scss";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Gilroy";
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    .left{
+        display: flex;
+        flex-direction: column;
+
+        .shirt-name{
+            padding: 0 10px;
+        }
+        .shirts{
+            display: flex;
+            .shirt{
+                input[type="radio"]{
+                    display: none;
+                    &:checked + label {
+                        border-color: #333;
+                    }
+
+                    &:checked + label:before {
+                    content: "✓";
+                    background-color: #333;
+                    transform: scale(1);
+                    }
+
+                    &:checked + label img {
+                        transform: scale(0.9);
+                        box-shadow: 0 0 5px #333;
+                        z-index: -1;
+                    }
+                }
+                label{
+                    border: 1px solid #ddd;
+                    padding: 10px;
+                    display: block;
+                    position: relative;
+                    margin: 10px;
+                    cursor: pointer;
+                    
+                    &:before {
+                    background-color: white;
+                    color: white;
+                    content: " ";
+                    display: block;
+                    border-radius: 50%;
+                    border: 1px solid grey;
+                    position: absolute;
+                    top: -5px;
+                    left: -5px;
+                    width: 25px;
+                    height: 25px;
+                    text-align: center;
+                    line-height: 25px;
+                    transition-duration: 0.4s;
+                    transform: scale(0);
+                    }
+
+                    .img-div{
+                        width: 150px;
+                        overflow: hidden;
+                        img{
+                            transition-duration: 0.2s;
+                            transform-origin: 50% 50%;
+                            width: 100%;
+                            height: 100%;
+                            object-fit: contain ;
+                        }
+                }
+                    
+                    .name-div{
+                        span{
+
+                        }
+                    }
+                }
+            }
+        }
+
+        .shirtdetails{
+            .detail{
+                display: flex;
+                flex-direction: column;
+                .color-name{
+                    margin-top: 10px;
+                    h3{
+                        padding: 10px;
+                    }
+                }
+                .colors{
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    padding-left: 10px;
+                    .color{
+                        border: 2px solid gray;
+                        border-radius: 50%;
+                        padding: 2px;
+                        input[type="radio"]{
+                            display: none;
+                            &:checked + label {
+                                border-color: #333;
+                            }
+                            &:checked + label:before {
+                                content: "✓";
+                                background-color: #333;
+                                transform: scale(1);
+                                width: 20px;
+                                height: 20px;
+                                border-radius: 50%;
+                            }
+                        }
+                        label{
+                            display: block;
+                            width: 40px;
+                            height: 40px;
+                            border-radius: 50%;
+                            cursor: pointer;
+                            position: relative;
+
+                            &:before{
+                                position: absolute;
+                                top: -5px;
+                                left: -5px;
+                                width: 20px;
+                                height: 20px;
+                                text-align: center;
+                                line-height: 21px;
+                                color: #fff;
+                            }
+                        }
+                        
+                    }
+                    .color:has(input:checked) {
+                        border-color: #0098ff;
+                        box-shadow: 0px 4px 14px rgba(56, 167, 247, 0.29);
+                    }
+                }
+            }
+            .sizes-div{
+                .size-name{
+                    margin-top: 10px;
+                    h3{
+                        padding: 10px;
+                    }
+                }
+                .sizes{
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    padding-left: 10px;
+                    .size{
+                
+                        input[type="radio"]{
+                            display: none;
+                            &:checked + label {
+                                border-color: #0098ff;
+                                box-shadow: 0px 4px 14px rgba(56, 167, 247, 0.29);
+                            }
+                            &:checked + label:before {
+                                content: "✓";
+                                background-color: #333;
+                                transform: scale(1);
+                                width: 20px;
+                                height: 20px;
+                                border-radius: 50%;
+                            }
+                        }
+                        label{
+                            display: block;
+                            position: relative;
+                            border-radius: 8px;
+                            border: 2px solid #d2d1d1;
+                            padding: 5px 10px;
+                            cursor: pointer;
+                            &:before{
+                                position: absolute;
+                                top: -8px;
+                                left: -8px;
+                                width: 20px;
+                                height: 20px;
+                                text-align: center;
+                                line-height: 21px;
+                                color: #fff;
+                            }
+                        }
+                    }
+                    .size:has(input:checked) {
+                        
+                    }
+                }
+            }
+        }
+
+        .location-name{
+            margin-top: 20px;
+            h3{
+                padding: 0 10px;
+            }
+        }
+
+        .locations{
+            display: flex;
+            flex-wrap: wrap;
+            .location{
+                input[type="checkbox"]{
+                    display: none;
+                    &:checked + label {
+                        border-color: #333;
+                    }
+
+                    &:checked + label:before {
+                    content: "✓";
+                    background-color: #333;
+                    transform: scale(1);
+                    }
+
+                    &:checked + label img {
+                        transform: scale(0.9);
+                        box-shadow: 0 0 5px #333;
+                        z-index: -1;
+                    }
+                }
+                label{
+                    border: 1px solid #ddd;
+                    padding: 10px;
+                    display: block;
+                    position: relative;
+                    margin: 10px;
+                    cursor: pointer;
+                    
+                    &:before {
+                    background-color: white;
+                    color: white;
+                    content: " ";
+                    display: block;
+                    border-radius: 50%;
+                    border: 1px solid grey;
+                    position: absolute;
+                    top: -5px;
+                    left: -5px;
+                    width: 25px;
+                    height: 25px;
+                    text-align: center;
+                    line-height: 25px;
+                    transition-duration: 0.4s;
+                    transform: scale(0);
+                    }
+
+                    .img-div{
+                        width: 150px;
+                        overflow: hidden;
+                        img{
+                            transition-duration: 0.2s;
+                            transform-origin: 50% 50%;
+                            width: 100%;
+                            height: 100%;
+                            object-fit: contain ;
+                        }
+                }
+                    
+                    .name-div{
+                        span{
+
+                        }
+                    }
+                }
+            }
+            .shirtdetails{
+                .detail{
+
+                }
+            }
+        }
+
+        .fileupload-name{
+            display: none;
+            h3{
+                padding: 10px 10px 10px 0;
+            }
+        }   
+
+        .fileuploads-content:has(.fileuploads > :not(.displaynone)) .fileupload-name {
+        display: block;
+        }
+
+        .fileuploads-content{
+            padding-left: 10px;
+            .fileuploads{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                input::-webkit-outer-spin-button,
+                input::-webkit-inner-spin-button {
+                    -webkit-appearance: none;
+                    margin: 0;
+                }
+                input[type=number] {
+                    -moz-appearance: textfield;
+                }
+                .fileupload{
+                    width: 300px;
+                    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    padding: 10px;
+                    border-radius: 8px;
+                    border: 1px solid #d2d1d1;
+                    position: relative;
+                    
+                    .name-div{
+                        text-align: center;
+                        span{
+                            font-size: 22px;
+                        }
+                    }
+                    .removed{
+                        display: none !important;
+                    }
+                    .uploadagain{
+                        display: flex;
+                        justify-content: flex-end;
+                        position: absolute;
+                        top: 50px;
+                        right: 15px;
+                        width: 100%;
+                        z-index: 9;
+                        button{
+                            border: 0;
+                            background: 0;
+                            outline: 0;
+                            cursor: pointer;
+                            img{
+                                width: 20px;
+                                height: 20px;
+                            }
+                        }
+                    }
+                    .input-div{
+                        input{
+                            display: none;
+                        }
+                        label{
+                            width: 100%;
+                            height: 300px;
+                            max-height: 300px;
+                            background: #ddd;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            color: #aaa;
+                            border: 2px dashed currentcolor;
+                            cursor: pointer;
+                            font-family: sans-serif;
+                            outline: none;
+                            overflow: hidden;
+                        }
+                    }
+                    .img-div{
+                        width: 100%;
+                        height: 300px;
+                        max-height: 300px;
+                        position: relative;
+                        img{
+                            width: 100%;
+                            height: 100%;
+                            max-height: 300px;
+                            // object-fit: contain;
+                            position: absolute;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%, -50%);
+                        }
+                    }
+                    .smallbuttons{
+                        button{
+                            background: 0;
+                            border: 0;
+                            cursor: pointer;
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            span{
+                                font-size: 14px;
+                                &:hover{
+                                    text-decoration: underline;
+                                    color: rgb(49, 95, 233);
+                                }
+                            }
+                            img.preserveicon{
+                                width: 14px;
+                                height: 14px;
+                            }
+                        }
+                    }
+                    .size{
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        input{
+                            height: 40px;
+                            width: 100%;
+                            padding: 0 5px 0 5px;
+                            border: 1px solid #d6dae0;
+                            border-radius: 4px;
+                            outline: 0;
+                            &:focus{
+                                border-color: #0098ff;
+                                box-shadow: 0px 4px 14px rgba(56, 167, 247, 0.29);
+                            }
+                        }
+                        span{
+                            flex: 2;
+                        }
+                        .innerinputdiv{
+                            position: relative;
+                            flex: 5;
+                            .suffixinch{
+                                position: absolute;
+                                right: 26px;
+                                top: 11px;
+                                color: rgba(164, 187, 202, 0.5);
+                                pointer-events: none;
+                                font-size: 16px;
+                                max-width: 40%;
+                                overflow: hidden;
+                            }
+                            .up,
+                            .down{
+                                background-color: #ccc;
+                                cursor: pointer;
+                                position: absolute;
+                                width: 16px;
+                                height: 16px;
+                                right: 3px;
+                                opacity: .5;
+                            }
+                            .up{
+                                top: 3px;
+                                &::after{
+                                    content: "";
+                                    display: block;
+                                    border-color: #000 rgba(0, 0, 0, 0);
+                                    border-style: solid;
+                                    border-width: 0px 5px 5px 5px;
+                                    height: 0px;
+                                    position: absolute;
+                                    left: 0;
+                                    right: 0;
+                                    margin: auto auto;
+                                    width: 0px;
+                                    top: 5px;
+                                    cursor: pointer;
+                                }
+                            }
+                            .down{
+                                bottom: 3px;
+                                &::after{
+                                    content: "";
+                                    display: block;
+                                    border-color: #000 rgba(0, 0, 0, 0);
+                                    border-style: solid;
+                                    border-width: 5px 5px 0px 5px;
+                                    height: 0px;
+                                    position: absolute;
+                                    left: 0;
+                                    right: 0;
+                                    margin: auto auto;
+                                    width: 0px;
+                                    bottom: 5px;
+                                    cursor: pointer;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .fileupload.frontcenter .img-div{
+                    background: url("./frontcenter-bg.png");
+                    background-position: center;
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                }
+                .fileupload.leftsleeve .img-div{
+                    background: url("./leftsleeve-bg.png");
+                    background-position: center;
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                }
+                .fileupload.rightsleeve .img-div{
+                    background: url("./rightsleeve-bg.png");
+                    background-position: center;
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                }
+                .fileupload.frontleftchest .img-div{
+                    background: url("./frontchest-bg.png");
+                    background-position: center;
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                }
+                .fileupload.back .img-div{
+                    background: url("./backcenter-bg.png");
+                    background-position: center;
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                }
+            }
+        }
+    }
+    .right{
+        width: 400px;
+        padding: 20px;
+        background-color: #d2d1d1;
+        min-height: 100vh;
+        
+        .receipt-div{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            position: sticky;
+            top: 20px;
+            .receipt{
+                background-color: #fff;
+                padding: 10px;
+                box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+                border-radius: 8px;
+                .title-div, .receipt-items, .receipt-total{
+                    padding: 10px;
+                }
+                
+                .receipt-items{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    .item{
+                        display: flex;
+                        justify-content: space-between;
+                        span{
+                            font-size: 18px;
+                        }
+                    }
+                }
+
+                .receipt-total{
+                    border-top: 1px solid #d2d1d1;
+                    .total{
+                        display: flex;
+                        justify-content: space-between;
+                        span{
+                            font-size: 18px;
+                            font-weight: bold;
+                        }
+                    }
+                }
+            }
+
+            .quantity-div{
+                background-color: #fff;
+                border-radius: 8px;
+                box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+                width: 100%;
+                padding: 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                span{
+                    font-size: 18px;
+                }
+                .quantity{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    .minus-div, .plus-div{
+                        button{
+                            border: 0;
+                            cursor: pointer;
+                            background-color: #d2d1d1;
+                            border-radius: 8px;
+                            width: 25px;
+                            height: 25px;
+                            i{
+                                font-size: 17px;
+                            }
+                        }
+                    }
+                    .input-div{
+                        input{
+                            border: none;
+                            outline: none;
+                            width: 60px;
+                            text-align: center;
+                            font-size: 18px;
+                            padding: 0 12px;
+                            -webkit-user-select: none;
+                            -moz-user-select: none;
+                            user-select: none;
+                            height: 100%;
+                            text-align: center;
+                        }
+                        input[type=number] {
+                            -moz-appearance: textfield;
+                        }
+                        input::-webkit-outer-spin-button,
+                        input::-webkit-inner-spin-button {
+                            -webkit-appearance: none;
+                            margin: 0;
+                        }
+                    }
+                }
+            }
+
+            .addtocartdiv{
+                
+                .addtocart{
+                    border-radius: 8px;
+                    background-color: #007B00;
+                    border: 0;
+                    width: 100%;
+                    padding: 10px;
+                    color: #fff;
+                    font-weight: bold;
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+}
+
+.displaynone{
+    display: none !important;
+}
+

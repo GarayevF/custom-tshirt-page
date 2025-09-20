@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content">
+        <div class="left">
+            <div class="shirt-name">
+                <h3>Choose Your Shirt</h3>
+            </div>
+            <div class="shirts">
+                <div class="shirt">
+                    <input type="radio" name="shirt" id="tshirt" value="tshirt" data-price="12" data-title="T-shirt" class="calculate" checked>
+                    <label for="tshirt">
+                        <div class="img-div">
+                            <img src="tshirtdefault.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Unisex T-shirt</span>
+                        </div>  
+                    </label>
+                </div>
+                <div class="shirt">
+                    <input type="radio" name="shirt" id="sweatshirt" value="sweatshirt" data-price="14" data-title="Sweatshirt" class="calculate">
+                    <label for="sweatshirt">
+                        <div class="img-div">
+                            <img src="sweatshirtdefault.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Sweatshirt</span>
+                        </div>
+                    </label>
+                    
+                </div>
+                <div class="shirt">
+                    <input type="radio" name="shirt" id="hoodie" value="hoodie" data-price="16" data-title="Hoodie" class="calculate">
+                    <label for="hoodie">
+                        <div class="img-div">
+                            <img src="hoodiedefault.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Hoodie</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+            <div class="shirtdetails">
+                <div class="detail colors-div">
+                    <div class="color-name">
+                        <h3>Choose Color</h3>
+                    </div>
+                    <div class="colors">
+                        <div class="color">
+                            <input type="radio" name="color" id="a1" checked>
+                            <label style="background-color: red;" for="a1"></label>
+                        </div>
+                        <div class="color">
+                            <input type="radio" name="color" id="a2">
+                            <label style="background-color: green;" for="a2"></label>
+                        </div>
+                        <div class="color">
+                            <input type="radio" name="color" id="a3">
+                            <label style="background-color: blue;" for="a3"></label>
+                        </div>
+                        <div class="color">
+                            <input type="radio" name="color" id="a4">
+                            <label style="background-color: yellow;" for="a4"></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="detail sizes-div">
+                    <div class="size-name">
+                        <h3>Choose Size</h3>
+                    </div>
+                    <div class="sizes">
+                        <div class="size">
+                            <input type="radio" name="size" id="b1" checked>
+                            <label for="b1">Small</label>
+                        </div>
+                        <div class="size">
+                            <input type="radio" name="size" id="b2">
+                            <label for="b2">Medium</label>
+                        </div>
+                        <div class="size">
+                            <input type="radio" name="size" id="b3">
+                            <label for="b3">Large</label>
+                        </div>
+                        <div class="size">
+                            <input type="radio" name="size" id="b4">
+                            <label for="b4">X-Large</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="location-name">
+                <h3>Choose Print Location</h3>
+            </div>
+            <div class="locations">
+                <div class="location">
+                    <input type="checkbox" name="location" data-target="frontleftchest" id="frontleftchest" value="frontleftchest" data-price="2"  data-title="Front Left Chest" class="calculate">
+                    <label for="frontleftchest">
+                        <div class="img-div">
+                            <img src="frontleftchest.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Front Left Chest</span>
+                        </div>  
+                    </label>
+                </div>
+                <div class="location">
+                    <input type="checkbox" name="location" data-target="frontcenter" id="frontcenter" value="frontcenter" data-price="3"  data-title="Front Center" class="calculate">
+                    <label for="frontcenter">
+                        <div class="img-div">
+                            <img src="tshirtdefault.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Front Center</span>
+                        </div>
+                    </label>
+                    
+                </div>
+                <div class="location">
+                    <input type="checkbox" name="location" data-target="back" id="back" value="back" data-price="3" data-title="Back Center" class="calculate">
+                    <label for="back">
+                        <div class="img-div">
+                            <img src="back.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Back</span>
+                        </div>
+                    </label>
+                </div>
+                <div class="location">
+                    <input type="checkbox" name="location" data-target="rightsleeve" id="rightsleeve" value="rightsleeve" data-price="4" data-title="Right Sleeve" class="calculate">
+                    <label for="rightsleeve">
+                        <div class="img-div">
+                            <img src="rightsleeve.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Right Sleeve</span>
+                        </div>
+                    </label>
+                </div>
+                <div class="location">
+                    <input type="checkbox" name="location" data-target="leftsleeve" id="leftsleeve" value="leftsleeve" data-price="4" data-title="Left Sleeve" class="calculate">
+                    <label for="leftsleeve">
+                        <div class="img-div">
+                            <img src="leftsleeve.png" alt="">
+                        </div>
+                        <div class="name-div">
+                            <span>Left Sleeve</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+            <div class="fileuploads-content">
+                <div class="fileupload-name">
+                    <h3>Upload Files</h3>
+                </div>
+                <div class="fileuploads">
+                    <div class="fileupload frontleftchest displaynone" data-key="frontleftchest">
+                        <div class="name-div">
+                            <span>Front Left Chest</span>
+                        </div>
+                        <div class="uploadagain removed">
+                            <button id="uploadagain"><img src="bin.png" alt=""></button>
+                        </div>
+                        <div class="input-div">
+                            <input type="file" name="frontleftchest" id="frontleftchestinput">
+                            <label for="frontleftchestinput">Choose an Image</label>
+                        </div>
+                        <div class="img-div displaynone">
+                            <img alt="">
+                        </div>
+                        <div class="smallbuttons">
+                            <button><span>Preserve Aspect Ratio</span> <img class="preserveicon" src="padlock.png" alt=""></button>
+                        </div>
+                        <div class="size width">
+                            <span>Width</span>
+                            <div class="innerinputdiv">
+                                <input id="frontwidth" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                        <div class="size height">
+                            <span>Height</span>
+                            <div class="innerinputdiv">
+                                <input id="frontheight" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fileupload frontcenter displaynone" data-key="frontcenter">
+                        <div class="name-div">
+                            <span>Front Center</span>
+                        </div>
+                        <div class="uploadagain removed">
+                            <button id="uploadagain"><img src="bin.png" alt=""></button>
+                        </div>
+                        <div class="input-div">
+                            <input type="file" name="frontcenter" id="frontcenterinput">
+                            <label for="frontcenterinput">Choose an Image</label>
+                        </div>
+                        <div class="img-div displaynone">
+                            <img alt="">
+                        </div>
+                        <div class="smallbuttons">
+                            <button><span>Preserve Aspect Ratio</span> <img class="preserveicon" src="padlock.png" alt=""></button>
+                        </div>
+                        <div class="size width">
+                            <span>Width</span>
+                            <div class="innerinputdiv">
+                                <input id="frontwidth" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                        <div class="size height">
+                            <span>Height</span>
+                            <div class="innerinputdiv">
+                                <input id="frontheight" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fileupload back displaynone" data-key="back">
+                        <div class="name-div">
+                            <span>Back</span>
+                        </div>
+                        <div class="uploadagain removed">
+                            <button id="uploadagain"><img src="bin.png" alt=""></button>
+                        </div>
+                        <div class="input-div">
+                            <input type="file" name="back" id="backinput">
+                            <label for="backinput">Choose an Image</label>
+                        </div>
+                        <div class="img-div displaynone">
+                            <img alt="">
+                        </div>
+                        <div class="smallbuttons">
+                            <button><span>Preserve Aspect Ratio</span> <img class="preserveicon" src="padlock.png" alt=""></button>
+                        </div>
+                        <div class="size width">
+                            <span>Width</span>
+                            <div class="innerinputdiv">
+                                <input id="frontwidth" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                        <div class="size height">
+                            <span>Height</span>
+                            <div class="innerinputdiv">
+                                <input id="frontheight" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fileupload rightsleeve displaynone" data-key="rightsleeve">
+                        <div class="name-div">
+                            <span>Right Sleeve</span>
+                        </div>
+                        <div class="uploadagain removed">
+                            <button id="uploadagain"><img src="bin.png" alt=""></button>
+                        </div>
+                        <div class="input-div">
+                            <input type="file" name="rightsleeve" id="rightsleeveinput">
+                            <label for="rightsleeveinput">Choose an Image</label>
+                        </div>
+                        <div class="img-div displaynone">
+                            <img alt="">
+                        </div>
+                        <div class="smallbuttons">
+                            <button><span>Preserve Aspect Ratio</span> <img class="preserveicon" src="padlock.png" alt=""></button>
+                        </div>
+                        <div class="size width">
+                            <span>Width</span>
+                            <div class="innerinputdiv">
+                                <input id="frontwidth" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                        <div class="size height">
+                            <span>Height</span>
+                            <div class="innerinputdiv">
+                                <input id="frontheight" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="fileupload leftsleeve displaynone" data-key="leftsleeve">
+                        <div class="name-div">
+                            <span>Left Sleeve</span>
+                        </div>
+                        <div class="uploadagain removed">
+                            <button id="uploadagain"><img src="bin.png" alt=""></button>
+                        </div>
+                        <div class="input-div">
+                            <input type="file" name="leftsleeve" id="leftsleeveinput">
+                            <label for="leftsleeveinput">Choose an Image</label>
+                        </div>
+                        <div class="img-div displaynone">
+                            <img alt="">
+                        </div>
+                        <div class="smallbuttons">
+                            <button><span>Preserve Aspect Ratio</span> <img class="preserveicon" src="padlock.png" alt=""></button>
+                        </div>
+                        <div class="size width">
+                            <span>Width</span>
+                            <div class="innerinputdiv">
+                                <input id="frontwidth" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                        <div class="size height">
+                            <span>Height</span>
+                            <div class="innerinputdiv">
+                                <input id="frontheight" type="number">
+                                <div class="up"></div>
+                                <div class="down"></div>
+                                <div class="suffixinch">inch</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="receipt-div">
+                <div class="receipt">
+                    <div class="title-div">
+                        <h3>Order Summary</h3>
+                    </div>
+                    <div class="receipt-items">
+                        
+                    </div>
+                    <div class="receipt-total">
+                        <div class="total"><span>Total</span><span>$0</span></div>
+                    </div>
+                </div>
+                <div class="quantity-div">
+                    <span>Quantity</span>
+                    <div class="quantity">
+                        <div class="minus-div">
+                            <button class="decrease-btn"><i class="fa-solid fa-minus"></i></button>
+                        </div>
+                        <div class="input-div">
+                            <input id="quantity-input" type="number" class="quantity-input calculate" min="10" step="1" value="10">
+                        </div>
+                        <div class="plus-div">
+                            <button class="increase-btn"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="addtocartdiv">
+                    <button class="addtocart">Add To Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+<script src="shirt.js"></script>
+</html>
