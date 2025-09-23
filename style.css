@@ -49,6 +49,7 @@
 }
 .content .left .shirts {
   display: flex;
+  flex-wrap: wrap;
 }
 .content .left .shirts .shirt input[type=radio] {
   display: none;
@@ -495,15 +496,16 @@
   background-repeat: no-repeat;
 }
 .content .right {
-  width: 400px;
   padding: 20px;
-  background-color: #d2d1d1;
+  background-color: #dfdfdf;
   min-height: 100vh;
 }
 .content .right .receipt-div {
+  width: 360px;
+  min-width: 360px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 10px;
   position: sticky;
   top: 20px;
 }
@@ -602,4 +604,30 @@
 
 .displaynone {
   display: none !important;
+}
+
+@media screen and (max-width: 1000px) {
+  .content {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .content .left .shirts, .content .left .locations {
+    justify-content: center;
+  }
+  .content .left .fileuploads-content .fileuploads .fileupload {
+    width: 100%;
+  }
+  .content .left .fileuploads-content .fileuploads .fileupload .img-div {
+    background-size: contain !important;
+  }
+  .content .right {
+    min-height: unset;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .content .right .receipt-div {
+    width: 100%;
+    max-width: 600px;
+  }
 }/*# sourceMappingURL=style.css.map */
